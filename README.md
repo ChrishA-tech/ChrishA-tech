@@ -8,12 +8,24 @@
   <a href="mailto:chrishpepfelixa@gmail.com"><img src="https://img.shields.io/badge/Email-chrishpepfelixa%40gmail.com-5ec4f7?style=flat-square&labelColor=0b0b0f&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-I build ML and LLM systems and test every one on data it hasn't seen. MSc Data Science & AI at the University of
-Liverpool; before that, ML extraction at Filed (F1 0.94 on 200+ tax files a day) and Python data pipelines at DHL
-(250+ hours of manual work saved a month). I publish the results that go against me too: ablations, leakage I found,
-baselines that won.
+Data Scientist specialising in credit risk, customer lifetime value, causal inference and calibration. MSc Data
+Science & AI at the University of Liverpool (dissertation submitted); before that, ML extraction at Filed
+(F1 0.94 on 200+ tax files a day) and Python data pipelines at DHL (250+ hours of manual work saved a month).
+I test every model on data it hasn't seen, and I publish the results that go against me too: ablations, leakage
+I found, baselines that won.
 
 <p align="center"><img src="metrics.svg" alt="Headline results" width="100%"/></p>
+
+### Credit, CLV and causal inference
+
+| Project | What to look at |
+| --- | --- |
+| **[Lending Strategy Lab](https://github.com/ChrishA-tech/lending-strategy-lab)** | Credit-risk backtest on 179,235 real Bondora loans: vintage default forecasts, loan NPV, payment-capped approval and break-even pricing. Calibration reported honestly, including where the model overpredicts defaults and is not yet suitable for setting real loan prices. |
+| **[Customer Retention & Lifetime Value](https://github.com/ChrishA-tech/customer-retention-clv)** | BG/NBD lifetime value and out-of-time churn modelling. Ranking by churn risk x predicted spend captures 43.5% of churn-lost revenue in the top 500 contacts, vs 10.2% under random selection. Brier score, calibration error and drift reported; retention trial sized at 1,363 customers per arm. Tests and CI. |
+| **[Email Uplift Targeting](https://github.com/ChrishA-tech/email-uplift-targeting)** | Causal uplift on a real 64,000-customer randomised test: S-, T- and X-learners benchmarked on held-out Qini, inverse-propensity policy evaluation, and the honest result that no targeting policy significantly beats mailing everyone. Tests and CI. |
+| **[Credit Risk in R](https://github.com/ChrishA-tech/r-credit-risk)** | Logistic, glmnet and GAM models with a cost-sensitive decision threshold: 21% lower expected error costs with a training-chosen threshold under a 5:1 cost matrix. Tests and CI. |
+| **[TensorFlow Credit Validation](https://github.com/ChrishA-tech/tensorflow-credit-validation)** | Challenger validation done properly: TensorFlow vs logistic regression, calibration bins, bootstrap intervals, subgroup checks and a PRA SS1/23 model-risk mapping. The challenger did not win, and the write-up says so. |
+| **[Live Credit Risk](https://github.com/ChrishA-tech/live-credit-risk)** | US credit-card delinquency forecasting with a chronological holdout, paired block bootstrap and an explicit advancement rule the challenger failed. |
 
 ### Featured projects
 
@@ -37,7 +49,7 @@ The [interactive portfolio](https://chrisha-tech.github.io/replay/) also covers 
 | **[HandoverWatch NW](https://github.com/ChrishA-tech/handoverwatch-nw)** | Ambulance handover delays and time to assessment and treatment across 19 North West NHS trusts, with a held-out forecast benchmark. [Open the dashboard](https://chrisha-tech.github.io/handoverwatch/). |
 | **[Patient Feedback Analyser](https://github.com/ChrishA-tech/patient-feedback-analyser)** | Sentiment classification, entity extraction and complaint themes across 215,063 public drug reviews. Reports local benchmarks and tracks the pending SageMaker run. |
 | **[Retail Demand Copilot](https://github.com/ChrishA-tech/retail-demand-copilot)** | Demand forecasting and inventory decisions evaluated on 1.07 million order lines. |
-| **[Customer Retention & Lifetime Value](https://github.com/ChrishA-tech/customer-retention-clv)** | Churn and expected spend for prioritising retention outreach, with a follow-up trial design. |
+| **[Customer Retention & Lifetime Value](https://github.com/ChrishA-tech/customer-retention-clv)** | Churn x expected-spend targeting captures 43.5% of churn-lost revenue in the top 500 contacts vs 10.2% random, with BG/NBD lifetime value, calibration reporting and a follow-up trial design. |
 | **[Growth Experimentation Platform](https://github.com/ChrishA-tech/growth-experimentation-platform)** | dbt SQL funnel models and an onboarding experiment measuring activation. |
 | **[MLOps Platform](https://github.com/ChrishA-tech/mlops-platform)** | Model registry, Kubernetes serving, drift monitoring and CI/CD. |
 
@@ -49,7 +61,7 @@ The [interactive portfolio](https://chrisha-tech.github.io/replay/) also covers 
 
 **Retail and customer analytics**
 
-[Email Uplift Targeting](https://github.com/ChrishA-tech/email-uplift-targeting) · [Review Insights RAG](https://github.com/ChrishA-tech/review-insights-rag) · [E-commerce ML Platform](https://github.com/ChrishA-tech/ecomm-ml-platform)
+[Customer Retention & CLV](https://github.com/ChrishA-tech/customer-retention-clv) · [Email Uplift Targeting](https://github.com/ChrishA-tech/email-uplift-targeting) · [Review Insights RAG](https://github.com/ChrishA-tech/review-insights-rag) · [E-commerce ML Platform](https://github.com/ChrishA-tech/ecomm-ml-platform)
 
 **Data engineering and ML systems**
 
@@ -57,7 +69,7 @@ The [interactive portfolio](https://chrisha-tech.github.io/replay/) also covers 
 
 **Finance and insurance**
 
-[Fraud Detection](https://github.com/ChrishA-tech/fraud-detection) · [Credit Risk in R](https://github.com/ChrishA-tech/r-credit-risk) · [FinRisk Service](https://github.com/ChrishA-tech/finrisk-service) · [Insurance Operations Automation](https://github.com/ChrishA-tech/insurance-ops-automation) · [Bending Spoons Financial Analysis](https://github.com/ChrishA-tech/bending-spoons-financial-analysis) · [Model Grid](https://github.com/ChrishA-tech/model-grid)
+[Lending Strategy Lab](https://github.com/ChrishA-tech/lending-strategy-lab) · [Credit Risk in R](https://github.com/ChrishA-tech/r-credit-risk) · [TensorFlow Credit Validation](https://github.com/ChrishA-tech/tensorflow-credit-validation) · [Live Credit Risk](https://github.com/ChrishA-tech/live-credit-risk) · [Fraud Detection](https://github.com/ChrishA-tech/fraud-detection) · [FinRisk Service](https://github.com/ChrishA-tech/finrisk-service) · [Insurance Operations Automation](https://github.com/ChrishA-tech/insurance-ops-automation) · [Bending Spoons Financial Analysis](https://github.com/ChrishA-tech/bending-spoons-financial-analysis) · [Model Grid](https://github.com/ChrishA-tech/model-grid)
 
 **Apps and developer tools**
 
@@ -67,4 +79,4 @@ The [interactive portfolio](https://chrisha-tech.github.io/replay/) also covers 
 
 <p align="center"><img src="stack.svg" alt="Tech stack" width="100%"/></p>
 
-<p align="center"><sub>Open to AI Engineer, Machine Learning Engineer and Data Scientist roles in the UK.</sub></p>
+<p align="center"><sub>Open to Data Scientist, Machine Learning Engineer and AI Engineer roles in the UK. Based in Liverpool, open to relocating.</sub></p>
