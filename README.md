@@ -27,6 +27,18 @@ I found, baselines that won.
 | **[TensorFlow Credit Validation](https://github.com/ChrishA-tech/tensorflow-credit-validation)** | Challenger validation done properly: TensorFlow vs logistic regression, calibration bins, bootstrap intervals, subgroup checks and a PRA SS1/23 model-risk mapping. The challenger did not win, and the write-up says so. |
 | **[Live Credit Risk](https://github.com/ChrishA-tech/live-credit-risk)** | US credit-card delinquency forecasting with a chronological holdout, paired block bootstrap and an explicit advancement rule the challenger failed. |
 
+### Agents, evaluation and data products
+
+| Project | What to look at |
+| --- | --- |
+| **[AI Model Validation Toolkit](https://github.com/ChrishA-tech/ai-model-validation-toolkit)** | Champion and challenger validation on 30,000 real credit records: XGBoost, LightGBM, CatBoost, PyTorch and TensorFlow compared on the same held-out split, with calibration, drift, fairness, stress tests, TreeSHAP, a model card and a risk register. 109 tests, 93% coverage, CI. |
+| **[Delivery Agent Evals](https://github.com/ChrishA-tech/delivery-agent-evals)** | User-facing delivery agent with routing evaluation, guardrails, human handover and a ship gate that rose from 0.7857 to 1.0, grounded in live Environment Agency flood data and GOV.UK bank holidays. 12 tests, CI. |
+| **[Enterprise Workflow Agent](https://github.com/ChrishA-tech/enterprise-workflow-agent)** | TypeScript HR and finance workflows with approval routing, segregation of duties and an audit log, grounded in live GOV.UK guidance, bank holidays and exchange rates. 9 tests, CI. |
+| **[Markets Data Product](https://github.com/ChrishA-tech/markets-data-product)** | Product specification, metrics tree and experiment design for a rates data product, with live ECB reference rates passing completeness and duplicate checks. 6 tests, CI. |
+| **[Coding Agent Rollout Evals](https://github.com/ChrishA-tech/coding-agent-rollout-evals)** | Rollout readiness scoring for coding agents on real public repositories, with guardrail checks on real diffs and a GO, PILOT or NO-GO gate with reasons. 16 tests, CI. |
+| **[Sourcing Intake Agent](https://github.com/ChrishA-tech/sourcing-intake-agent)** | Procurement intake agent grounded in live UK Contracts Finder data, with policy checks, guardrails and an audit trail. 54 tests, 92.6% coverage, CI. |
+| **[Lakehouse Medallion Pipeline](https://github.com/ChrishA-tech/lakehouse-medallion-pipeline)** | Bronze, silver and gold medallion pipeline on live Open-Meteo and GOV.UK data, with Delta-format tables and data quality gates. 26 tests, 93% coverage, CI. |
+
 ### Featured projects
 
 **Flagship project · VoltFlex UK.** Compare a rolling charging optimiser with an earliest-charge baseline across 84 reproducible simulated cases. The dashboard shows where the optimiser loses and lets you export the selected results. [Open the replay](https://chrisha-tech.github.io/replay/?project=voltflex-uk) · [View VoltFlex on GitHub](https://github.com/ChrishA-tech/voltflex-uk).
