@@ -38,6 +38,9 @@ I found, baselines that won.
 | **[Coding Agent Rollout Evals](https://github.com/ChrishA-tech/coding-agent-rollout-evals)** | Rollout readiness scoring for coding agents on real public repositories, with guardrail checks on real diffs and a GO, PILOT or NO-GO gate with reasons. 16 tests, CI. |
 | **[Sourcing Intake Agent](https://github.com/ChrishA-tech/sourcing-intake-agent)** | Procurement intake agent grounded in live UK Contracts Finder data, with policy checks, guardrails and an audit trail. 54 tests, 92.6% coverage, CI. |
 | **[Lakehouse Medallion Pipeline](https://github.com/ChrishA-tech/lakehouse-medallion-pipeline)** | Bronze, silver and gold medallion pipeline on live Open-Meteo and GOV.UK data, with Delta-format tables and data quality gates. 26 tests, 93% coverage, CI. |
+| **[Exploited Vulnerability Telemetry](https://github.com/ChrishA-tech/exploited-vulnerability-telemetry)** | Streaming-style cyber threat telemetry on live CISA KEV and FIRST EPSS data. |
+| **[Document Extraction Evals](https://github.com/ChrishA-tech/document-extraction-evals)** | Live document extraction and validation evaluation on real public PDFs. |
+| **[Vet Safety Daily Automation](https://github.com/ChrishA-tech/vet-safety-daily-automation)** | TypeScript daily automation over live openFDA animal adverse event reports. |
 
 ### Featured projects
 
