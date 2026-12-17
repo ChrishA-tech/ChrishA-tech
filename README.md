@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="hero.svg" alt="Chrish Pep Felix A — Data Scientist and AI / ML Engineer" width="100%"/>
+  <img src="hero.svg" alt="Chrish Pep Felix A - Data Scientist and AI / ML Engineer" width="100%"/>
 </p>
 
 <p align="center">
@@ -8,11 +8,7 @@
   <a href="mailto:chrishpepfelixa@gmail.com"><img src="https://img.shields.io/badge/Email-chrishpepfelixa%40gmail.com-5ec4f7?style=flat-square&labelColor=0b0b0f&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-Data Scientist specialising in credit risk, customer lifetime value, causal inference and calibration. MSc Data
-Science & AI at the University of Liverpool (dissertation submitted); before that, ML extraction at Filed
-(F1 0.94 on 200+ tax files a day) and Python data pipelines at DHL (250+ hours of manual work saved a month).
-I test every model on data it hasn't seen, and I publish the results that go against me too: ablations, leakage
-I found, baselines that won.
+Data Scientist and AI/ML Engineer building LLM extraction and retrieval systems, agent evaluations and model validation tooling. MSc Data Science and AI at the University of Liverpool, dissertation submitted. Before that, ML extraction at Filed, reaching F1 0.94 on 200+ tax files a day, and Python data pipelines at DHL, saving 250+ hours of manual work a month. Credit risk, customer lifetime value, causal inference and calibration run through the projects below. I test every model on data it has not seen, and I publish the results that go against me too: ablations, leakage I found, baselines that won.
 
 <p align="center"><img src="metrics.svg" alt="Headline results" width="100%"/></p>
 
@@ -31,6 +27,10 @@ I found, baselines that won.
 
 | Project | What to look at |
 | --- | --- |
+| **[Filings Knowledge Graph](https://github.com/ChrishA-tech/filings-knowledge-graph)** | Knowledge graph of companies, people, relationships and filing events from live SEC EDGAR data, with provenance on every edge: 104 nodes, 112 edges, source fidelity 112 of 112. AWS-ready Lambda handler, API Gateway routes, S3 and DynamoDB adapters, SAM template and Docker container image, with the Docker build checked in CI. AWS-ready, not deployed. 25 tests, CI. |
+| **[UK Macro Nowcasting Lab](https://github.com/ChrishA-tech/uk-macro-nowcasting-lab)** | Next-month UK CPI inflation forecasting from live ONS and Bank of England data, with an 83-month expanding rolling-origin backtest against a naive baseline. The naive baseline won overall, MAE 0.411 pp against 0.469 pp for ridge, and the error analysis by period is published in the repo. 25 tests, 89 percent coverage, CI. |
+| **[InterviewSignal](https://github.com/ChrishA-tech/InterviewSignal)** | Review interview notes against the speaker's own words: paste a labelled transcript, choose one speaker, and open any quote at its original line. A reviewer must include or exclude every excerpt before exporting the notes. Includes a 50-case evaluation and a live transcript import check. |
+| **[vbench - Verifier Bench](https://github.com/ChrishA-tech/verifier-bench)** | Benchmark harness for verifiers, not models: 19 Python code tasks and 20 math tasks, mutation testing that rejected 88 of 90 single-point mutants, and contamination checks against 26,606 Python standard library files. Cross-model replication across 117 responses, with Wilson intervals. |
 | **[AI Model Validation Toolkit](https://github.com/ChrishA-tech/ai-model-validation-toolkit)** | Champion and challenger validation on 30,000 real credit records: XGBoost, LightGBM, CatBoost, PyTorch and TensorFlow compared on the same held-out split, with calibration, drift, fairness, stress tests, TreeSHAP, a model card and a risk register. 109 tests, 93% coverage, CI. |
 | **[Delivery Agent Evals](https://github.com/ChrishA-tech/delivery-agent-evals)** | User-facing delivery agent with routing evaluation, guardrails, human handover and a ship gate that rose from 0.7857 to 1.0, grounded in live Environment Agency flood data and GOV.UK bank holidays. 12 tests, CI. |
 | **[Enterprise Workflow Agent](https://github.com/ChrishA-tech/enterprise-workflow-agent)** | TypeScript HR and finance workflows with approval routing, segregation of duties and an audit log, grounded in live GOV.UK guidance, bank holidays and exchange rates. 9 tests, CI. |
