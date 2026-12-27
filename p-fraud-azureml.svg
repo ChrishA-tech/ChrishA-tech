@@ -17,6 +17,6 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <rect class="bar" x="0" y="2" width="160" height="2" fill="url(#g)"/>
 <text x="24" y="42" font-size="20" font-weight="600" fill="#fff">Fraud Detection on Azure ML</text>
 <text x="24" y="74" font-size="22" font-weight="300" fill="#5ec4f7">PR-AUC 0.993 · p95 121 ms</text>
-<text x="24" y="106" font-size="13.5" fill="#b7b7bf">Pipeline job, MLflow, model registry and a managed</text><text x="24" y="125" font-size="13.5" fill="#b7b7bf">online endpoint over 6.36M transactions.</text>
+<text x="24" y="106" font-size="13.5" fill="#b7b7bf">Pipeline job, MLflow, model registry and a managed</text><text x="24" y="125" font-size="13.5" fill="#b7b7bf">endpoint, on 6.36M simulated payments.</text>
 <rect x="24" y="150" width="70" height="24" rx="12" fill="#1f2a33"/><text x="59" y="166" font-size="12" fill="#5ec4f7" text-anchor="middle">Azure ML</text><rect x="101.6" y="150" width="62" height="24" rx="12" fill="#1f2a33"/><text x="133" y="166" font-size="12" fill="#5ec4f7" text-anchor="middle">XGBoost</text><rect x="172.0" y="150" width="55" height="24" rx="12" fill="#1f2a33"/><text x="200" y="166" font-size="12" fill="#5ec4f7" text-anchor="middle">MLflow</text><rect x="235.2" y="150" width="55" height="24" rx="12" fill="#1f2a33"/><text x="263" y="166" font-size="12" fill="#5ec4f7" text-anchor="middle">pytest</text>
 </g></svg>
